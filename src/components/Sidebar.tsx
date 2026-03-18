@@ -50,7 +50,7 @@ export default function Sidebar({ userRole }: SidebarProps) {
         { label: 'Loans & Advances', path: '/admin/loans-advances' },
       ],
     },
-    { icon: TrendingUp, label: 'Travel', path: '/admin/travel', hasSubmenu: false },
+    { icon: TrendingUp, label: 'Travel Setup', path: '/admin/travel-setup', hasSubmenu: false },
   ]
 
   const employeeMenuItems = [
@@ -64,9 +64,11 @@ export default function Sidebar({ userRole }: SidebarProps) {
         { label: 'Create Expense', path: '/employee/create-expense' },
         { label: 'Local Conveyance', path: '/employee/conveyance' },
         { label: 'Communication Claims', path: '/employee/communication-claims' },
+        { label: 'Travel Claim', path: '/employee/travel' },
+        { label: 'Budget & Advances', path: '/employee/budget-advances' },
+        { label: 'Corporate Card', path: '/employee/corporate-card' },
       ],
     },
-    { icon: TrendingUp, label: 'Travel', path: '/employee/travel', hasSubmenu: false },
   ]
 
   const menuItems = userRole === 'admin' ? adminMenuItems : employeeMenuItems

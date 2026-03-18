@@ -10,11 +10,15 @@ import PolicySetup from './pages/admin/PolicySetup'
 import ApprovalWorkflowSetup from './pages/admin/ApprovalWorkflowSetup'
 import BudgetSetup from './pages/admin/BudgetSetup'
 import CorporateCardSetup from './pages/admin/CorporateCardSetup'
+import TravelSetup from './pages/admin/TravelSetup'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard'
 import ExpenseCreation from './pages/employee/ExpenseCreation'
 import ClaimsList from './pages/employee/ClaimsList'
 import EmployeeConveyance from './pages/employee/EmployeeConveyance'
 import EmployeeCommunicationClaims from './pages/employee/EmployeeCommunicationClaims'
+import TravelClaim from './pages/employee/TravelClaim'
+import BudgetAdvances from './pages/employee/BudgetAdvances'
+import CorporateCard from './pages/employee/CorporateCard'
 import ApprovalQueue from './pages/approval/ApprovalQueue'
 import AccountsProcessing from './pages/accounts/AccountsProcessing'
 
@@ -36,6 +40,7 @@ function App() {
           <Route path="/admin/corporate-cards" element={<CorporateCardSetup />} />
           <Route path="/admin/local-conveyance" element={<LocalConveyanceSetup />} />
           <Route path="/admin/communication-conveyance" element={<CommunicationConveyanceSetup />} />
+          <Route path="/admin/travel-setup" element={<TravelSetup />} />
           
           {/* Employee Routes */}
           <Route path="/employee" element={<EmployeeDashboard />} />
@@ -43,6 +48,9 @@ function App() {
           <Route path="/employee/create-expense" element={<ExpenseCreation />} />
           <Route path="/employee/conveyance" element={<EmployeeConveyance />} />
           <Route path="/employee/communication-claims" element={<EmployeeCommunicationClaims />} />
+          <Route path="/employee/travel" element={<TravelClaim />} />
+          <Route path="/employee/budget-advances" element={<BudgetAdvances />} />
+          <Route path="/employee/corporate-card" element={<CorporateCard />} />
           
           {/* Approval Routes */}
           <Route path="/approval" element={<ApprovalQueue />} />
